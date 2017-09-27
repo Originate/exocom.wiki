@@ -8,5 +8,5 @@
 - [ ] Scalability
 - [ ] Versioning
 - [ ] Front-end support
-- [ ] support more languages
 - [ ] Schema validation
+- [ ] support more languages
