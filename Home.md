@@ -9,4 +9,5 @@
 - [ ] Versioning
 - [ ] Front-end support
 - [ ] Schema validation
+- [ ] At-least-once delivery
 - [ ] support more languages
